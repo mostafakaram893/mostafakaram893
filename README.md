@@ -18,6 +18,7 @@ I build end-to-end analytics projects: from database design and SQL to interacti
 
 | Project | What it is | Stack |
 |---|---|---|
+| [Vodafone Customer Churn Dashboard](https://github.com/mostafakaram893/vodafone-customer-churn-dashboard) | Four-page churn analytics dashboard on 7,043 customer records: who leaves, what they have in common, and which services and payment habits put a customer at risk | Power BI, Power Query, DAX, HTML/CSS |
 | [El Ezaby Supply Chain Dashboard](https://github.com/mostafakaram893/el-ezaby-supply-chain-dashboard) | Four-page pharmacy supply-chain dashboard covering sales, locations, quality and shipping, in the El Ezaby brand identity | Power BI, Power Query, DAX, HTML/CSS |
 | [CS Lab Campaign & Sales Dashboard](https://github.com/mostafakaram893/cs-lab-campaign-sales-dashboard) | Interactive campaign and sales dashboard with ROAS, CPA and funnel analysis, built in the CS Lab brand identity | Power BI, DAX, HTML/CSS |
 | [University Management & Analytics System](https://github.com/mostafakaram893/university-management-system) | ERD, 13-table normalized SQL Server database, 12 analytical queries, and a 3-page Power BI report | T-SQL, ERD, Power BI |
@@ -29,3 +30,4 @@ I build end-to-end analytics projects: from database design and SQL to interacti
 ## 📫 Get in Touch
 
 The fastest way to reach me is by [email](mailto:mostafakaram373@gmail.com) or [LinkedIn](https://www.linkedin.com/in/mostafa-karam-9b60a1437).
+
