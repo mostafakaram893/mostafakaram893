@@ -18,6 +18,7 @@ I build end-to-end analytics projects: from database design and SQL to interacti
 
 | Project | What it is | Stack |
 |---|---|---|
+| [El Ezaby Supply Chain Dashboard](https://github.com/mostafakaram893/el-ezaby-supply-chain-dashboard) | Four-page pharmacy supply-chain dashboard covering sales, locations, quality and shipping, in the El Ezaby brand identity | Power BI, Power Query, DAX, HTML/CSS |
 | [CS Lab Campaign & Sales Dashboard](https://github.com/mostafakaram893/cs-lab-campaign-sales-dashboard) | Interactive campaign and sales dashboard with ROAS, CPA and funnel analysis, built in the CS Lab brand identity | Power BI, DAX, HTML/CSS |
 | [University Management & Analytics System](https://github.com/mostafakaram893/university-management-system) | ERD, 13-table normalized SQL Server database, 12 analytical queries, and a 3-page Power BI report | T-SQL, ERD, Power BI |
 | [B.TECH Sales & Performance Dashboard](https://github.com/mostafakaram893/B-Tech-Sales-Dashboardd) | 4-page executive sales dashboard with custom HTML/CSS/SVG visuals and advanced DAX | Power BI, DAX, HTML/CSS |
